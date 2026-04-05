@@ -1,0 +1,14 @@
+name: SMAP
+root_dir: data/raw/SMAP
+processed_dir: data/processed/SMAP
+window_size: 128
+horizon: 1
+stride: 1
+train_ratio: 0.7
+val_ratio: 0.1
+calibration_ratio: 0.1
+test_ratio: 0.1
+normalization: robust
+feature_group_strategy: correlation
+feature_group_count: 8
+

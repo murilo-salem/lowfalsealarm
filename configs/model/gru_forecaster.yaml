@@ -1,0 +1,7 @@
+name: gru_forecaster
+family: baseline
+hidden_dim: 96
+layers: 2
+dropout: 0.1
+predictive_horizon: 1
+

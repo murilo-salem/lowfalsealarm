@@ -1,0 +1,5 @@
+name: residual_iforest
+family: baseline
+n_estimators: 256
+contamination: auto
+

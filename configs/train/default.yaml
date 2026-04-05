@@ -1,0 +1,10 @@
+epochs: 20
+batch_size: 64
+learning_rate: 0.001
+weight_decay: 1.0e-5
+optimizer: adam
+early_stopping_patience: 5
+gradient_clip_norm: 1.0
+mixed_precision: false
+save_every_epoch: false
+

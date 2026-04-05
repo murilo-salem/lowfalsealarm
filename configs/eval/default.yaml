@@ -1,0 +1,11 @@
+threshold_grid_points: 200
+far_targets: [0.001, 0.005, 0.01, 0.05]
+event_tolerance: 10
+label_reduction: first
+test_channel_dropout_rate: 0.0
+test_channel_dropout_seed: 42
+postprocess_grid:
+  k_values: [1, 3, 5]
+  n_values: [1, 5, 7]
+  cusum_thresholds: [2.5, 5.0, 7.5]
+  cusum_drifts: [0.05, 0.1]

@@ -1,0 +1,6 @@
+name: temporal_autoencoder
+family: baseline
+hidden_dim: 96
+latent_dim: 48
+dropout: 0.1
+

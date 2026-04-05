@@ -1,0 +1,40 @@
+name: cmad_lfa
+family: main
+backbone: tcn
+hidden_dim: 96
+dropout: 0.1
+predictive_horizon: 1
+score_weights:
+  pred: 1.0
+  recon: 1.0
+  cross: 1.0
+learnable_score_weights: false
+loss_weights:
+  pred: 1.0
+  recon: 1.0
+  cross: 0.5
+tcn:
+  levels: 4
+  kernel_size: 3
+gru:
+  layers: 2
+cross_sensor:
+  hidden_dim: 128
+  group_strategy: ${data.feature_group_strategy}
+  group_count: ${data.feature_group_count}
+aggregator:
+  normalization: mad
+  method: weighted_sum
+calibration:
+  method: split
+  alpha: 0.01
+  rolling_window: 512
+  mondrian_clusters: 4
+smoothing:
+  enabled: true
+  method: kofn
+  k: 3
+  n: 5
+  cusum_threshold: 5.0
+  cusum_drift: 0.1
+

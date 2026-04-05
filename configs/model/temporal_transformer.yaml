@@ -1,0 +1,7 @@
+name: temporal_transformer
+family: baseline
+hidden_dim: 96
+layers: 2
+heads: 4
+dropout: 0.1
+

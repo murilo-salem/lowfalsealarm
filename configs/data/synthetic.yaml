@@ -1,0 +1,20 @@
+name: synthetic
+root_dir: data/raw/synthetic
+processed_dir: data/processed/synthetic
+window_size: 64
+horizon: 1
+stride: 1
+train_ratio: 0.6
+val_ratio: 0.2
+calibration_ratio: 0.1
+test_ratio: 0.1
+normalization: robust
+feature_group_strategy: correlation
+feature_group_count: 4
+synthetic:
+  num_series: 4
+  series_length: 2500
+  num_features: 12
+  anomaly_fraction: 0.03
+  seed: 123
+

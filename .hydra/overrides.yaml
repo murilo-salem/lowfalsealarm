@@ -1,0 +1,16 @@
+- data=WADI
+- runtime.device=cuda
+- runtime.seed=42
+- runtime.num_workers=8
+- train.mixed_precision=false
+- train.batch_size=128
+- train.epochs=6
+- train.early_stopping_patience=2
+- data.window_size=256
+- data.horizon=5
+- model.predictive_horizon=5
+- eval.label_reduction=any
+- experiment.name=paper_wadi_full_manual_subsystem_h5_w256
+- experiment.output_dir=runs/paper_wadi_full_manual_subsystem_h5_w256
+- model=cmad_lfa
+- data.feature_group_strategy=manual_subsystem

@@ -1,0 +1,20 @@
+defaults:
+  - data: synthetic
+  - model: cmad_lfa
+  - train: default
+  - eval: default
+  - _self_
+
+experiment:
+  name: ${data.name}_${model.name}_${now:%Y%m%d_%H%M%S}
+  output_dir: runs/${experiment.name}
+  tags: []
+
+runtime:
+  seed: 42
+  device: cpu
+  num_workers: 0
+
+hydra:
+  run:
+    dir: .

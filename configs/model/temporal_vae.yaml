@@ -1,0 +1,7 @@
+name: temporal_vae
+family: baseline
+hidden_dim: 96
+latent_dim: 32
+dropout: 0.1
+beta: 0.2
+
